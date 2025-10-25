@@ -1,0 +1,9 @@
+-- Step 1: Create Staging Table
+DROP TABLE IF EXISTS stg_sales;
+
+CREATE TABLE stg_sales (
+    sale_id INTEGER,
+    customer_name TEXT,
+    amount REAL,
+    sale_date TEXT
+);
